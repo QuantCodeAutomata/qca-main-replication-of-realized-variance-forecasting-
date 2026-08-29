@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment
+.env
+
+# Raw data files (exclude root/data-level dumps; allow results deliverables)
+data/*.csv
+data/*.parquet
+data/*.pkl
+*.pkl
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Results (large outputs)
+results/*.npy
+results/*.npz
